@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/regurgitate/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "regurgitate-animated-logo.svg"
-    logo-alt: "A hexagon logo for the regurgitate extension."
+    logo:
+      light:
+        path: "regurgitate-animated-logo.svg"
+        alt: "A hexagon logo for the regurgitate extension."
+      dark:
+        path: "regurgitate-animated-logo-dark.svg"
+        alt: "A hexagon logo for the regurgitate extension."
     style: "floating"
     search: true
     tools:

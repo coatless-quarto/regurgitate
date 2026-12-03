@@ -1,4 +1,4 @@
-# regurgitate  <img src="docs/regurgitate-animated-logo.svg" align ="right" alt="" width ="150"/>
+# regurgitate  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/regurgitate-animated-logo-dark.svg"><img src="docs/regurgitate-animated-logo.svg" align ="right" alt="" width ="150"/></picture>
 
 The regurgitate Quarto extension collects code blocks and their execution results, placing them in a "Code Appendix" at the end of your document.
 
